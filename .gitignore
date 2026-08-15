@@ -1,0 +1,14 @@
+# ── Python 运行时 ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ── 语料 / 产物（体积大，勿提交）──
+*.txt
+!requirements.txt
+*.log
+output/
+data/
+corpus/
